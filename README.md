@@ -12,9 +12,6 @@ This project is a complete simulation of a medium-sized enterprise network infra
 *   **Network Security (ACLs):** Extended Access Control Lists to restrict inter-departmental traffic (e.g., blocking Sales from accessing IT resources while allowing Web access).
 *   **Device Security:** Console, VTY, and Privileged EXEC mode passwords.
 
-## 🗺️ Network Topology
-*(Insert Topology.png here)*
-
 ## 📝 IP Addressing Plan
 | Site | VLAN / Network | Network Address | Default Gateway |
 | :--- | :--- | :--- | :--- |
